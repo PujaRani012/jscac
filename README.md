@@ -1,0 +1,2 @@
+# jscac
+for learning javascript
